@@ -1,6 +1,6 @@
 cask "animac" do
-  version "0.4.1"
-  sha256 "e51c2b20b9e4fa9fe0490d7ba56d8d64fecb03228fa22bb5a002714597f7b686"
+  version "0.4.2"
+  sha256 "84db3d871a7e359eb2344890f0fa3388ec60129e212372125622d0abd5c9a89a"
 
   url "https://github.com/warkurr/AniMac/releases/download/v#{version}/AniMac.dmg"
   name "AniMac"
